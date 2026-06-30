@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+*.egg-info/
+.env
+node_modules/
+*.log
+datasets/
+saved_models/
